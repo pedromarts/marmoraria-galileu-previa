@@ -165,7 +165,7 @@ section,footer{position:relative}
 .obra video{position:absolute;inset:0;height:100%;display:block;pointer-events:none}
 .obra button:hover :is(img,video){transform:scale(1.045)}
 .obra figcaption{padding:0 10px;border-left:1px solid var(--linha);margin-top:10px}
-.obra b,.visor b{display:block;font:400 18px/1.25 var(--titulo)}
+.obra b,.visor b{display:block;text-wrap:balance;font:400 18px/1.25 var(--titulo)}
 .obra span,.visor figcaption span{display:block;margin-top:3px;font-size:14px;line-height:1.45;color:var(--claro)}
 @media(min-width:900px){
   .galeria{margin-top:68px} .vivas,.tira{gap:clamp(14px,1.500vw,24px)}

@@ -7,7 +7,7 @@ const suave = calmo ? "auto" : "smooth";
 // "viva" = tem vídeo da obra sendo desenhada: video/<arq>.mp4 e img/vazio-<arq>.webp (o cômodo antes)
 const FOTOS = [
   { arq: "gourmet", viva: 1, w: 1080, h: 1350, nome: "Área gourmet", texto: "Balcão com luz embutida", alt: "Área gourmet com balcão em pedra preta, painel de madeira e luz embutida sob o tampo" },
-  { arq: "escada-preta", viva: 1, w: 1080, h: 1350, nome: "Escada preta", texto: "Pisos e espelhos polidos", alt: "Escada revestida em pedra preta polida contra parede branca" },
+  { arq: "escada-preta", viva: 1, w: 1080, h: 1350, nome: "Escada em preto polido", texto: "Pisos e espelhos", alt: "Escada revestida em pedra preta polida contra parede branca" },
   { arq: "cozinha", viva: 1, w: 1080, h: 1350, nome: "Cozinha", texto: "Bancada preta com cuba dupla", alt: "Bancada de cozinha em pedra preta fosca com cuba dupla e armários de madeira" },
   { arq: "escada-curva", viva: 1, w: 1080, h: 1350, nome: "Escada curva", texto: "Degraus cortados em leque", alt: "Escada curva vista de cima, com degraus em pedra bege de veios marrons" },
   { arq: "ilha", w: 1080, h: 810, nome: "Ilha em mármore", texto: "Tampo com lateral até o piso", alt: "Ilha comprida em mármore branco com veios pretos, com a lateral descendo até o chão" },
