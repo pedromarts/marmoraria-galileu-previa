@@ -24,7 +24,7 @@ const PEDRAS = [
 const SERVICOS = ["Bancada", "Ilha", "Escada", "Soleira", "Revestimento", "Reparo", "Outra peça"];
 const FASES = ["No papel", "Em obra", "No final", "Pronta"];
 
-/* ───── Modo diurno e noturno: o site sempre abre no diurno ───── */
+/* ───── Modo diurno e noturno: o site sempre abre no noturno ───── */
 const raiz = document.documentElement, botaoTema = $("#tema");
 const aplicar = (tema) => {
   raiz.dataset.tema = tema;
